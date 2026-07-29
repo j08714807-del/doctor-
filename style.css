@@ -1,0 +1,615 @@
+/* ===== RESET & BASE ===== */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    color: #1a1a2e;
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 24px;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn--primary {
+    background-color: #4D77FF;
+    color: #fff;
+}
+
+.btn--outline {
+    background-color: transparent;
+    color: #1a1a2e;
+    border: 1.5px solid #e0e0e0;
+}
+
+.btn--outline:hover {
+    border-color: #4D77FF;
+    color: #4D77FF;
+}
+
+.btn--large {
+    padding: 15px 36px;
+    font-size: 15px;
+    border-radius: 50px;
+}
+
+/* ===== LABEL ===== */
+.label {
+    display: inline-block;
+    color: #4D77FF;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.label--white {
+    color: #fff;
+    opacity: 0.85;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #fff;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    gap: 16px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.header__logo h2 {
+    font-size: 22px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.header__logo h2 span {
+    color: #4D77FF;
+}
+
+.header__nav {
+    display: flex;
+    gap: 32px;
+}
+
+.header__nav a {
+    font-size: 15px;
+    font-weight: 500;
+    color: #444;
+    transition: color 0.2s;
+}
+
+.header__nav a:hover {
+    color: #4D77FF;
+}
+
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* ===========================
+   SECTION 1 — HERO
+=========================== */
+.section-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section-hero__text {
+    flex: 1;
+    max-width: 560px;
+}
+
+.section-hero__text h1 {
+    font-size: clamp(28px, 4vw, 50px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #1a1a2e;
+}
+
+.section-hero__text p {
+    margin-top: 20px;
+    color: #696969;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.section-hero__text .btn {
+    margin-top: 32px;
+}
+
+.section-hero__img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.section-hero__img img {
+    width: 100%;
+    max-width: 500px;
+    object-fit: contain;
+}
+
+/* ===========================
+   SECTION 2 — STEPS
+=========================== */
+.section-steps {
+    background-color: #f7f9ff;
+    padding: 80px 0;
+}
+
+.section-steps__header {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.section-steps__header h2 {
+    font-size: clamp(22px, 3vw, 36px);
+    font-weight: 800;
+    color: #1a1a2e;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.step-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 24px;
+    border-top: 3px solid #4D77FF;
+    box-shadow: 0 4px 20px rgba(77, 119, 255, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(77, 119, 255, 0.15);
+}
+
+.step-card img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+
+.step-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1a1a2e;
+}
+
+.step-card p {
+    font-size: 14px;
+    color: #696969;
+    line-height: 1.6;
+}
+
+/* ===========================
+   SECTION 3 — FIND DOCTOR
+=========================== */
+.section-find {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section-find__text {
+    flex: 1;
+    max-width: 520px;
+}
+
+.section-find__text h2 {
+    font-size: clamp(24px, 3vw, 42px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+}
+
+.section-find__desc {
+    color: #696969;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.section-find__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.section-find__feature img {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.section-find__feature p {
+    font-size: 14px;
+    color: #444;
+}
+
+.section-find__text .btn {
+    margin-top: 28px;
+}
+
+.section-find__imgs {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    max-width: 520px;
+}
+
+.section-find__main-img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.section-find__badge-img {
+    position: absolute;
+    width: 180px;
+    bottom: -20px;
+    left: 0;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+/* ===========================
+   SECTION 4 — SCHEDULE
+=========================== */
+.section-schedule {
+    background: linear-gradient(135deg, #4D77FF 0%, #2a55e8 100%);
+    padding: 80px 0;
+    margin-top: 80px;
+}
+
+.section-schedule__inner {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.section-schedule__img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.section-schedule__img img {
+    width: 100%;
+    max-width: 380px;
+    object-fit: contain;
+    border-radius: 16px;
+}
+
+.section-schedule__text {
+    flex: 1;
+}
+
+.section-schedule__text h2 {
+    font-size: clamp(22px, 3vw, 38px);
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.section-schedule__desc {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.section-schedule__feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.section-schedule__feature img {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+}
+
+.section-schedule__feature p {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.section-schedule__text .btn--primary {
+    background-color: #fff;
+    color: #4D77FF;
+    margin-top: 28px;
+}
+
+.section-schedule__text .btn--primary:hover {
+    background-color: #eef2ff;
+    opacity: 1;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    background-color: #1a1a2e;
+    padding: 48px 0 32px;
+    margin-top: 0;
+}
+
+.footer__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+.footer__brand h2 {
+    font-size: 22px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.footer__brand h2 span {
+    color: #4D77FF;
+}
+
+.footer__brand p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.footer__nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer__nav a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.footer__nav a:hover {
+    color: #4D77FF;
+}
+
+.footer__copy {
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 13px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+/* ===========================
+   RESPONSIVE — TABLET (≤1024px)
+=========================== */
+@media (max-width: 1024px) {
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-hero,
+    .section-find,
+    .section-schedule__inner {
+        gap: 32px;
+    }
+
+    .section-find__badge-img {
+        width: 140px;
+    }
+}
+
+/* ===========================
+   RESPONSIVE — MOBILE (≤768px)
+=========================== */
+@media (max-width: 768px) {
+    /* Header */
+    .header__inner {
+        flex-wrap: wrap;
+        padding-top: 14px;
+        padding-bottom: 14px;
+    }
+
+    .header__logo {
+        gap: 20px;
+    }
+
+    .header__nav {
+        gap: 20px;
+        order: 3;
+        width: 100%;
+    }
+
+    .header__actions {
+        gap: 8px;
+    }
+
+    /* Hero */
+    .section-hero {
+        flex-direction: column;
+        padding-top: 48px;
+        padding-bottom: 48px;
+        text-align: center;
+    }
+
+    .section-hero__text {
+        max-width: 100%;
+    }
+
+    .section-hero__img {
+        justify-content: center;
+    }
+
+    /* Steps */
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Find Doctor */
+    .section-find {
+        flex-direction: column;
+        padding-top: 60px;
+        padding-bottom: 60px;
+        text-align: center;
+    }
+
+    .section-find__text {
+        max-width: 100%;
+    }
+
+    .section-find__feature {
+        text-align: left;
+    }
+
+    .section-find__imgs {
+        max-width: 100%;
+        justify-content: center;
+    }
+
+    .section-find__badge-img {
+        width: 110px;
+        left: 10px;
+        bottom: -10px;
+    }
+
+    /* Schedule */
+    .section-schedule__inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-schedule__feature {
+        justify-content: center;
+    }
+}
+
+/* ===========================
+   RESPONSIVE — SMALL MOBILE (≤480px)
+=========================== */
+@media (max-width: 480px) {
+    .header__nav {
+        gap: 14px;
+    }
+
+    .header__nav a {
+        font-size: 13px;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn--large {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section-find__badge-img {
+        display: none;
+    }
+}
+
+
